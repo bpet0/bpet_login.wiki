@@ -1,6 +1,6 @@
 what we will show:   
-0. design philosophy   
-1. table detail  
-2. technical   
-3. roadmap  
-4. any interesting idea  
+1. design philosophy   
+2. table detail  
+3. technical   
+4. roadmap  
+5. any interesting idea  
